@@ -10,6 +10,10 @@
       .scanline { animation: scan 7s linear infinite; }
       .edge-a { stroke-dasharray: 5 9; animation: signal 1.8s linear infinite; }
       .edge-b { stroke-dasharray: 4 10; animation: signal 2.3s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor, .dot-live, .scanline, .edge-a, .edge-b { animation: none; }
+        .scanline { opacity: 0; }
+      }
     </style>
     <linearGradient id="bg-l" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FCFBF7"/>
@@ -42,7 +46,7 @@
     <text x="196" y="44" fill="#52525B">/about · BS Data Science · Lahore</text>
 
     <rect x="650" y="28" width="210" height="24" rx="6" fill="#FFFFFF" stroke="#D6D3C9"/>
-    <text x="755" y="44" text-anchor="middle" fill="#52525B" font-size="10.8">⌘K · ~/shipped · rust:2024</text>
+    <text x="755" y="44" text-anchor="middle" fill="#52525B" font-size="10.8">~/projects · open source</text>
   </g>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
@@ -52,7 +56,7 @@
   </g>
 
   <text x="40" y="209" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
-    Shoaib Shah — engineering local-first web software, data systems &amp; test-backed OSS fixes.
+    Shoaib Shah · Local-first software, developer tools and open source
   </text>
 
   <g transform="translate(40, 232)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.8">

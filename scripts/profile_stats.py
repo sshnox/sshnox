@@ -37,48 +37,48 @@ def account_stats(login):
             break
         page += 1
 
-    today = datetime.now(timezone.utc).date()
-    try:
-        cutoff = today.replace(year=today.year - 1)
-    except ValueError:  # February 29: use the final day of February last year.
-        cutoff = today.replace(year=today.year - 1, day=28)
-    merged = fetch(
-        "/search/issues",
-        q=f"author:{login} is:pr is:public is:merged -user:{login} merged:>={cutoff.isoformat()}",
-        per_page=1,
-    )
-    if merged["incomplete_results"]:
-        raise RuntimeError("GitHub returned incomplete pull request search results")
+    def upstream_count(state):
+        result = fetch(
+            "/search/issues",
+            q=f"is:pr is:public author:{login} -user:{login} is:{state}",
+            per_page=1,
+        )
+        if result["incomplete_results"]:
+            raise RuntimeError("GitHub returned incomplete pull request results")
+        return result["total_count"]
 
     return (
         ("Public repos", user["public_repos"]),
-        ("Followers", user["followers"]),
-        ("Stars earned", stars),
-        ("Merges (12 mo)", merged["total_count"]),
+        ("Stars", stars),
+        ("Merged PRs", upstream_count("merged")),
+        ("Open PRs", upstream_count("open")),
     )
 
 
 def render(stats):
+    date = datetime.now(timezone.utc).date().isoformat()
     summary = escape(", ".join(f"{name}: {value:,}" for name, value in stats))
     cells = []
     for i, (name, value) in enumerate(stats):
-        x = 27 + i * 188
-        cells.append(f'''
-    <rect x="{x}" y="68" width="174" height="81" rx="8" fill="#1a2b25" stroke="#3b5549"/>
-    <text x="{x+14}" y="105" fill="#c9f58c" font-family="Georgia,serif" font-size="32">{value:,}</text>
-    <text x="{x+14}" y="130" fill="#e2ede5" font-family="monospace" font-size="12">{escape(name)}</text>''')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="800" height="194" viewBox="0 0 800 194" role="img" aria-labelledby="title description">
-  <title id="title">Public GitHub stats</title>
-  <desc id="description">{summary}</desc>
-  <rect x="1" y="1" width="798" height="192" rx="13" fill="#101b1b" stroke="#3a544a" stroke-width="2"/>
-  <path d="M27 52h746m-746 111h746" stroke="#3a544a"/>
-  <circle cx="32" cy="33" r="4" fill="#c9f58c"/>
-  <text x="45" y="38" fill="#edf3e8" font-family="monospace" font-size="16" letter-spacing="2">GITHUB STATS</text>
-  <text x="773" y="38" text-anchor="end" fill="#afc0b7" font-family="monospace" font-size="11" letter-spacing="1">PUBLIC ACTIVITY</text>
-  {''.join(cells)}
-  <text x="27" y="182" fill="#afc0b7" font-family="monospace" font-size="10">STARS EXCLUDE FORKS · 12-MONTH MERGES EXCLUDE PERSONAL REPOS</text>
+        x = 100 + i * 200
+        color = ("#FDE047", "#F8FAFC", "#4ADE80", "#38BDF8")[i]
+        cells.append(f"""
+    <text x="{x}" y="88" fill="{color}" font-size="40" font-weight="700">{value:,}</text>
+    <text x="{x}" y="119" fill="#CBD5E1" font-size="20">{escape(name)}</text>""")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="800" height="144" viewBox="0 0 800 144" role="img" aria-labelledby="title desc">
+  <title id="title">Public GitHub activity on {date} UTC</title>
+  <desc id="desc">{summary}. Stars exclude forks. PRs exclude personal repositories.</desc>
+  <rect x="1" y="1" width="798" height="142" rx="14" fill="#10131B" stroke="#344155" stroke-width="2"/>
+  <g font-family="monospace" font-size="16" fill="#CBD5E1">
+    <text x="26" y="30" fill="#FDE047">~/activity</text>
+    <text x="774" y="30" text-anchor="end">{date} UTC</text>
+  </g>
+  <path d="M200 52v68M400 52v68M600 52v68" stroke="#344155"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    {''.join(cells)}
+  </g>
 </svg>
-'''
+"""
 
 
 if __name__ == "__main__":

@@ -9,6 +9,7 @@ on:
     paths:
       - '.github/workflows/profile-stats.yml'
       - 'scripts/profile_stats.py'
+      - 'scripts/test_profile_stats.py'
 
 permissions:
   contents: write
@@ -26,6 +27,8 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
+      - name: Test renderer
+        run: python3 -m unittest discover -s scripts
       - name: Render public account stats
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

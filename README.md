@@ -6,166 +6,74 @@
       <img alt="Shoaib Shah — Curious by nature. Builder by choice." src="./assets/hero-dark.svg" width="100%">
     </picture>
   </a>
-
-  <p>
-    <a href="https://shoaibshah.tech/"><img src="https://img.shields.io/badge/shoaibshah.tech-111113?style=flat-square&logo=vercel&logoColor=FDE047" alt="Website"></a>
-    <a href="https://www.linkedin.com/in/sshnox/"><img src="https://img.shields.io/badge/LinkedIn-in%2Fsshnox-111113?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"></a>
-    <a href="https://github.com/pulls?q=is%3Apr+author%3Asshnox"><img src="https://img.shields.io/badge/Upstream_PRs-Open_Source-111113?style=flat-square&logo=git&logoColor=4ADE80" alt="Open Source PRs"></a>
-    <a href="https://github.com/sshnox?tab=repositories"><img src="https://img.shields.io/badge/Repositories-64_Public-111113?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repositories"></a>
-  </p>
 </div>
 
-<br>
+# Shoaib Shah
 
-## `/about` · Live Engineering Console
+I build local-first software and developer tools, and I study data science in Lahore. I’m especially interested in what happens when a connection drops, two people edit the same document, or a file arrives in a format nobody expected.
 
-I'm **Shoaib Shah** (`@sshnox`) — a **BS Data Science student**, tech-focused entrepreneur, and independent builder. I turn concrete problems into fast, **local-first software**, explore **AI, data, and automation**, and ship test-backed fixes upstream.
+[Portfolio](https://shoaibshah.tech/) · [LinkedIn](https://www.linkedin.com/in/sshnox/) · [Repositories](https://github.com/sshnox?tab=repositories)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg">
-    <img alt="sshnox live engineering telemetry console" src="./assets/telemetry-dark.svg" width="100%">
-  </picture>
-</div>
+## Merged contributions
 
-<br>
-
-## `~/shipped` · Interactive Blueprints
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/sshnox/Signal-e2e-chat">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/signal-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/signal-light.svg">
-          <img alt="Signal-e2e-chat — Local E2EE messaging with relay and ratchet" src="./assets/cards/signal-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/sshnox/excise">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/excise-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/excise-light.svg">
-          <img alt="excise — Zero-upload C2PA, EXIF & XMP metadata stripper" src="./assets/cards/excise-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/sshnox/Real-time-collaborative-markdown-editor">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/crdt-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/crdt-light.svg">
-          <img alt="Real-time-collaborative-markdown-editor — Custom CRDT/OT engine" src="./assets/cards/crdt-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/sshnox/CLI-git-workflow-automator">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/gitcli-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/gitcli-light.svg">
-          <img alt="CLI-git-workflow-automator — Go Git workflow CLI" src="./assets/cards/gitcli-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/sshnox/transformer-lab">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/transformer-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/transformer-light.svg">
-          <img alt="transformer-lab — Interactive CSS 3D Transformer attention workbench" src="./assets/cards/transformer-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/sshnox/chatmeter">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/extensions-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/cards/extensions-light.svg">
-          <img alt="chatmeter & Claude-Usage-Tracker — Local-first Manifest V3 extensions" src="./assets/cards/extensions-dark.svg" width="100%">
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+- **[Archy #840](https://github.com/hslee16/Archy/pull/840) · Faster call graphs.** I collected line numbers in a list and converted them to a tuple once per edge. On a fixture with 80,000 calls to one dependency, median graph assembly time fell from **21.10 s to 0.16 s** across three runs, excluding parsing.
+- **[Amplitude #2208](https://github.com/amplitude/Amplitude-TypeScript/pull/2208) · Server-side rendering.** I guarded browser tracking setup so the TypeScript SDK can initialize when the server has no document, browser history or event listeners.
+- **[PETL #796](https://github.com/petl-developers/petl/pull/796) · Data integrity.** Appending rows after a partial read could overwrite existing data. I fixed the write position and added regression tests for repeated CSV and text appends.
+- **[AI Knowledge Explorer #1281](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1281) and [#1282](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1282) · Reliable retries.** I kept uploads available after failed extraction and preserved the full source text when expanding graph nodes.
+- **[Betaflight #5817](https://github.com/betaflight/betaflight-app/pull/5817) · Mobile controls.** I moved Blackbox Viewer actions into a compact menu on narrow screens and added regression tests for the toolbar.
 
 <details>
-<summary><strong>More shipped utilities (Data Hygiene · 3D · Analytics · Focus)</strong></summary>
-<br>
+<summary>More merged work in tooling, imports and documentation</summary>
 
-| Project | Domain | Summary |
-| :--- | :--- | :--- |
-| [`company-name-cleaner`](https://github.com/sshnox/company-name-cleaner) | Data Hygiene | Browser-local CSV & company name normalizer before CRM import |
-| [`github-stats`](https://github.com/sshnox/github-stats) | Analytics | Public GitHub API dashboard for stars, forks, languages & commit cadence |
-| [`landmarks-3d`](https://github.com/sshnox/landmarks-3d) | WebGL / 3D | Interactive Three.js gallery of four procedurally generated landmarks |
-| [`taskbell-clock`](https://github.com/sshnox/taskbell-clock) | Utility | Minimal standalone task clock & countdown timer |
-| [`Claude-Usage-Tracker-v2.1.0`](https://github.com/sshnox/Claude-Usage-Tracker-v2.1.0) | Extension | Inline Claude session, weekly & Opus usage tracker (no API keys) |
+- [Kubernetes minikube #24163](https://github.com/kubernetes/minikube/pull/24163) — Updated the GCP authentication example to use a public image and wait for the deployment before verification.
+- [Actual Budget #9564](https://github.com/actualbudget/actual/pull/9564) — Fixed Quicken imports that failed on `U` records while keeping the amount from the `T` record.
+- [PETL #823](https://github.com/petl-developers/petl/pull/823) — Added CI checks that install the wheel and source distribution in clean environments.
+- [jc #902](https://github.com/kellyjonbrazil/jc/pull/902) — Preserved leading spaces in filenames parsed from `wc` output.
 
 </details>
 
-<br>
+[All merged contributions](https://github.com/search?q=is%3Apr+author%3Asshnox+is%3Apublic+-user%3Asshnox+is%3Amerged&type=pullrequests) · [Open pull requests](https://github.com/search?q=is%3Apr+author%3Asshnox+is%3Apublic+-user%3Asshnox+is%3Aopen&type=pullrequests)
 
-## `git log --upstream` · Open-Source Engineering
+![Public repositories, stars on original projects, and merged and open pull requests in other owners’ public repositories](https://raw.githubusercontent.com/sshnox/sshnox/stats/github-stats.svg)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-pipeline-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/oss-pipeline-light.svg">
-    <img alt="Upstream OSS contribution pipeline" src="./assets/oss-pipeline-dark.svg" width="100%">
-  </picture>
-</div>
+## Selected projects
 
-<br>
+**[mdlive](https://github.com/sshnox/Real-time-collaborative-markdown-editor) · TypeScript**  
+A collaborative editing library that merges concurrent and offline edits. The RGA implementation handles operations that arrive out of order. The editor and server are still in development.
+
+**[Transformer Lab](https://github.com/sshnox/transformer-lab) · JavaScript and CSS 3D**  
+Follow a token through a transformer, pause at each stage and experiment with attention weights.
+
+**[Signal-style chat](https://github.com/sshnox/Signal-e2e-chat) · TypeScript and libsignal**  
+A local messaging prototype with two clients and a relay. It demonstrates how clients establish a session and rotate keys for each message.
+
+**[excise](https://github.com/sshnox/excise) · Browser APIs**  
+Remove EXIF, XMP and C2PA metadata from images in the browser without uploading the files.
 
 <details>
-<summary><strong>Inspect full upstream PR ledger (10+ active repositories)</strong></summary>
-<br>
+<summary>More tools and experiments</summary>
 
-| Repository | Technical Scope | PR |
-| :--- | :--- | :--- |
-| `amplitude/Amplitude-TypeScript` | Guard DOM tracking listeners (`document`, `addEventListener`, `history`) during SSR | [#2208](https://github.com/amplitude/Amplitude-TypeScript/pull/2208) |
-| `betaflight/betaflight-configurator` | Responsive mobile Blackbox Viewer toolbar, compact action menu & regression suite | [#5817](https://github.com/betaflight/betaflight-configurator/pull/5817) |
-| `petl-developers/petl` | Clean-environment wheel & sdist installation validation CI job | [#823](https://github.com/petl-developers/petl/pull/823) |
-| `xonsh/xonsh` | Preserve undecodable raw-byte selections when system clipboard encoding fails | [#6669](https://github.com/xonsh/xonsh/pull/6669) |
-| `sphinx-doc/sphinx` | Machine-readable LibreJS / SPDX license metadata on generated JS assets | [#14828](https://github.com/sphinx-doc/sphinx/pull/14828) |
-| `mbloch/mapshaper` | Ignore quoted punctuation & escaped quotes during CSV delimiter detection | [#715](https://github.com/mbloch/mapshaper/pull/715) |
-| `mafintosh/csv-parser` | Forward CLI `--quote` and `--escape` options into parser + process-level tests | [#256](https://github.com/mafintosh/csv-parser/pull/256) |
-| `jrnl-org/jrnl` | Keep CLI operational on `EACCES` / `EROFS` read-only config filesystems | [#2142](https://github.com/jrnl-org/jrnl/pull/2142) |
-| `ota-meshi/eslint-plugin-markdown-links` | Recognize legacy HTML named anchors (`<a name>`) and `#top` fragments | [#156](https://github.com/ota-meshi/eslint-plugin-markdown-links/pull/156) |
-| `trekhleb/javascript-algorithms` | Cache binary tree subtree heights across mutations & AVL removals | [#2254](https://github.com/trekhleb/javascript-algorithms/pull/2254) |
+- [gitflow](https://github.com/sshnox/CLI-git-workflow-automator) — A Go CLI for branch cleanup, interactive rebases and conventional commits.
+- [ChatMeter](https://github.com/sshnox/chatmeter) — A Chromium extension that pairs a manually recorded usage snapshot with local activity estimates.
+- [Company Name Cleaner](https://github.com/sshnox/company-name-cleaner) — Normalize company names in CSV files before a CRM import.
+- [GitHub Stats](https://github.com/sshnox/github-stats) — Explore public repository activity and languages.
+- [Landmarks 3D](https://github.com/sshnox/landmarks-3d) — Explore landmarks built procedurally in Three.js.
+- [Taskbell](https://github.com/sshnox/taskbell-clock) — A standalone task clock and countdown timer.
+- [Claude Usage Tracker](https://github.com/sshnox/Claude-Usage-Tracker-v2.1.0) — View session and weekly limits inside Claude.
 
 </details>
 
-<br>
+## How I work
 
-## House Rules
+I use TypeScript and JavaScript for browser tools, Python for data processing, and Go and Rust for systems work. I prefer keeping data on the user’s device when possible. For bug fixes, I try to reproduce the failure in a test before changing the implementation.
 
-```text
-01. Local-first by default   — if it can run in the browser or CLI without a backend, it should.
-02. Tests prove the fix      — every bugfix starts with a failing regression test on unchanged main.
-03. Small, sharp tools       — solve one real workflow cleanly rather than shipping a bloated suite.
-04. Build in public          — readable diffs, honest validation notes, and automated telemetry.
-```
+[Get in touch on LinkedIn](https://www.linkedin.com/in/sshnox/) · [Visit my website](https://shoaibshah.tech/)
 
 <details>
-<summary><strong>Architecture &amp; Rust live telemetry engine</strong></summary>
-<br>
+<summary>Behind this profile</summary>
 
-- **18 Custom Theme-Adaptive SVGs** — Pure CSS keyframe animations (GitHub-safe, zero JS, instant dark/light switching via `<picture>`).
-- **[`Cargo.toml`](./Cargo.toml) &amp; [`src/main.rs`](./src/main.rs)** — Compiled **Rust 2024 edition** telemetry generator (`ureq 3.5` with pure-Rust `rustls`, `serde`, `chrono`, and built-in `cargo test` unit tests) querying the GitHub REST API for live repos, stars, followers, open PRs, language ratios, and the **14-day public event cadence sparkline**.
-- **[`scripts/update-profile.workflow.yml`](./scripts/update-profile.workflow.yml)** — Daily scheduled GitHub Action (`06:00 UTC`) with Cargo caching (`Swatinem/rust-cache@v2`) that runs `cargo test` + `cargo run --release` and commits updated SVGs only on diff.
+The [stats workflow](.github/workflows/profile-stats.yml) runs hourly. The [Python renderer](scripts/profile_stats.py) counts stars on public repositories I own, excluding forks. Both pull request counts cover public repositories outside my account. The last successful snapshot stays visible if a refresh fails.
+
+[View the contribution animation](https://raw.githubusercontent.com/sshnox/sshnox/output/snake-dark.svg) · [Animation workflow](.github/workflows/contribution-animation.yml)
 
 </details>
-
----
-
-<p align="center">
-  <sub>∆ · <strong>Curious by nature. Builder by choice.</strong> · <a href="https://shoaibshah.tech/">shoaibshah.tech</a></sub>
-</p>
