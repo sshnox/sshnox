@@ -57,8 +57,8 @@ def account_stats(login):
 
 def render(stats, theme="dark"):
     palettes = {
-        "dark": ("#24231F", "#5A5448", "#F3EBDD", "#D99072", "#B9C0A5"),
-        "light": ("#F3EBDD", "#C6BBAA", "#24231F", "#A34F36", "#66705A"),
+        "dark": ("#191D1B", "#49514A", "#EFE6D5", "#CBA566", "#8DB4A7"),
+        "light": ("#F4EBDD", "#CABDA5", "#26251F", "#A44F38", "#406D64"),
     }
     background, rule, ink, rust, olive = palettes[theme]
     date = datetime.now(timezone.utc).date().isoformat()
@@ -74,7 +74,7 @@ def render(stats, theme="dark"):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" role="img" aria-labelledby="title desc">
   <title id="title">Public GitHub activity on {date} UTC</title>
   <desc id="desc">{summary}. Stars count owned public repositories, excluding forks. PRs count public repositories outside this account.</desc>
-  <rect x="0.5" y="0.5" width="419" height="239" rx="6" fill="{background}" stroke="{rule}"/>
+  <rect x="0.5" y="0.5" width="419" height="239" fill="{background}" stroke="{rule}"/>
   <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="{ink}">
     <text x="18" y="29" letter-spacing="0.7">PUBLIC ACTIVITY</text>
     <text x="402" y="29" text-anchor="end">{date} UTC</text>
