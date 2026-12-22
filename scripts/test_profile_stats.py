@@ -1,4 +1,6 @@
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from xml.etree import ElementTree
 
@@ -32,6 +34,42 @@ class StatsTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             stats.account_stats("demo")
 
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY_OWNER": "demo"})
+    @patch("profile_stats.account_stats")
+    def test_both_themes_export_the_same_snapshot_once(self, account_stats):
+        account_stats.return_value = (
+            ("Public repos", 4), ("Stars & <public>", 12),
+            ("Merged PRs", 2), ("Open PRs", 0),
+        )
+        with TemporaryDirectory() as directory:
+            output = Path(directory) / "dist"
+            with patch("profile_stats.Path", return_value=output):
+                stats.main()
+            dark = (output / "github-stats.svg").read_text(encoding="utf-8")
+            light = (output / "github-stats-light.svg").read_text(encoding="utf-8")
+        account_stats.assert_called_once_with("demo")
+        self.assertNotEqual(dark, light)
+        for content in (dark, light):
+            svg = ElementTree.fromstring(content)
+            self.assertIn("Stars & <public>: 12", svg.findtext("{*}desc"))
+            self.assertIn("Open PRs: 0", svg.findtext("{*}desc"))
+            self.assertIn("Stars & <public>", [node.text for node in svg.findall(".//{*}text")])
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY_OWNER": "demo"})
+    @patch("profile_stats.account_stats", side_effect=RuntimeError("Incomplete results"))
+    def test_failed_fetch_preserves_both_previous_exports(self, account_stats):
+        with TemporaryDirectory() as directory:
+            output = Path(directory)
+            files = [output / "github-stats.svg", output / "github-stats-light.svg"]
+            for file in files:
+                file.write_text("previous snapshot", encoding="utf-8")
+            with patch("profile_stats.Path", return_value=output):
+                with self.assertRaises(RuntimeError):
+                    stats.main()
+            for file in files:
+                self.assertEqual(file.read_text(encoding="utf-8"), "previous snapshot")
+
 
 if __name__ == "__main__":
     unittest.main()
+

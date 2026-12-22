@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">Shoaib Shah — Local-first software and developer tools</title>
+  <desc id="desc">Open-source contributor and data science student in Lahore. A conceptual diagram shows two separately marked documents connecting to a shared page. Decorative animation settles after 4.1 seconds.</desc>
+  <style>
+    .rule-draw { stroke-dasharray: 900; stroke-dashoffset: 0; }
+    .edit-a, .edit-b { stroke-dasharray: 76; stroke-dashoffset: 0; }
+    .route-a, .route-b { stroke-dasharray: 220; stroke-dashoffset: 0; }
+    .merged-lines, .seal { opacity: 1; }
+    @keyframes rule-in { from { stroke-dashoffset: 900; } to { stroke-dashoffset: 0; } }
+    @keyframes write-in { from { stroke-dashoffset: 76; } to { stroke-dashoffset: 0; } }
+    @keyframes route-in { from { stroke-dashoffset: 220; } to { stroke-dashoffset: 0; } }
+    @keyframes settle-in { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .rule-draw { animation: rule-in 0.8s ease-out 0s 1 both; }
+      .edit-a { animation: write-in 0.8s ease-out 0.8s 1 both; }
+      .edit-b { animation: write-in 0.8s ease-out 1.1s 1 both; }
+      .route-a { animation: route-in 1.05s ease-in-out 1.55s 1 both; }
+      .route-b { animation: route-in 1.05s ease-in-out 1.9s 1 both; }
+      .merged-lines { animation: settle-in 0.7s ease-out 2.9s 1 both; }
+      .seal { animation: settle-in 0.5s ease-out 3.6s 1 both; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .rule-draw, .edit-a, .edit-b, .route-a, .route-b, .merged-lines, .seal { animation: none; }
+    }
+  </style>
+  <defs>
+    <pattern id="paper-grain" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="5" r="0.55" fill="#F3EBDD" opacity="0.06"/>
+      <path d="M14 15h2" stroke="#F3EBDD" stroke-width="0.6" opacity="0.035"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="300" fill="#24231F"/>
+  <rect width="1000" height="300" fill="url(#paper-grain)"/>
+  <rect x="8.5" y="8.5" width="983" height="283" fill="none" stroke="#5E594B" stroke-width="1"/>
+  
+  <path d="M21 22h14M28 15v14M965 278h14M972 271v14" fill="none" stroke="#E2A388" stroke-width="1.1"/>
+  <text x="52" y="40" fill="#E2A388" font-family="ui-monospace, 'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="2">FIELD NOTES / SSHNOX</text>
+  <text x="948" y="40" text-anchor="end" fill="#C7BFAE" font-family="ui-monospace, 'Courier New', monospace" font-size="12" letter-spacing="1.5">SOFTWARE / IN PRACTICE</text>
+  <text x="49" y="124" fill="#F3EBDD" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700" letter-spacing="-2.6">Shoaib Shah</text>
+  <g fill="#F3EBDD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="500" letter-spacing="-0.5">
+    <text x="54" y="172">Local-first software</text>
+    <text x="54" y="211">&amp; developer tools</text>
+  </g>
+  <path d="M628 78V222" stroke="#5E594B" stroke-width="1"/>
+  <g transform="translate(676 61)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="137" cy="94" r="85" stroke="#5E594B" stroke-width="1" stroke-dasharray="2 8" opacity="0.65"/>
+    <path d="M127 1h20M137-9v20" stroke="#C9AB76" stroke-width="1" opacity="0.65"/>
+    <path d="M0 0h53l13 13v61H0Z" fill="#2C2B25" stroke="#BBC6A4" stroke-width="1.7"/>
+    <path d="M53 0v13h13M13 23h27M13 32h38" stroke="#BBC6A4" stroke-width="1.7"/>
+    <path class="edit-a" d="M13 45h37M13 54h24" stroke="#E2A388" stroke-width="2.2"/>
+    <path d="M0 112h53l13 13v61H0Z" fill="#2C2B25" stroke="#BBC6A4" stroke-width="1.7"/>
+    <path d="M53 112v13h13M13 135h27M13 144h38" stroke="#BBC6A4" stroke-width="1.7"/>
+    <path class="edit-b" d="M13 157h37M13 166h24" stroke="#BBC6A4" stroke-width="2.2"/>
+    <path class="route-a" d="M67 37C120 37 111 100 171 100" stroke="#E2A388" stroke-width="1.8"/>
+    <path class="route-b" d="M67 149C120 149 111 100 171 100" stroke="#BBC6A4" stroke-width="1.8"/>
+    <path d="M169 94l10 6-10 6Z" fill="#E2A388" stroke="#E2A388" stroke-width="1"/>
+    <path d="M183 42h68l20 20v102h-88Z" fill="#2C2B25" stroke="#C9AB76" stroke-width="1.9"/>
+    <path d="M251 42v20h20" stroke="#C9AB76" stroke-width="1.9"/>
+    <path d="M198 78h37" stroke="#F3EBDD" stroke-width="2.2"/>
+    <g class="merged-lines" stroke-width="2">
+      <path d="M198 94h53M198 103h42" stroke="#E2A388"/>
+      <path d="M198 116h53M198 125h29" stroke="#BBC6A4"/>
+    </g>
+    <g class="seal">
+      <circle cx="247" cy="144" r="10.5" fill="#24231F" stroke="#BBC6A4" stroke-width="1.5"/>
+      <path d="M242 144l3.5 3.5 6-7" stroke="#BBC6A4" stroke-width="2"/>
+    </g>
+  </g></g>
+  <path class="rule-draw" d="M52 252H948" stroke="#E2A388" stroke-width="1.5"/>
+  <text x="53" y="278" fill="#C7BFAE" font-family="ui-monospace, 'Courier New', monospace" font-size="13" letter-spacing="1.3">OPEN-SOURCE CONTRIBUTOR</text>
+  <text x="948" y="278" text-anchor="end" fill="#C7BFAE" font-family="ui-monospace, 'Courier New', monospace" font-size="13" letter-spacing="1.3">DATA SCIENCE · LAHORE</text>
+  
+</svg>

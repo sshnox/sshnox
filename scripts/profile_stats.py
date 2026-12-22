@@ -55,34 +55,46 @@ def account_stats(login):
     )
 
 
-def render(stats):
+def render(stats, theme="dark"):
+    palettes = {
+        "dark": ("#24231F", "#5A5448", "#F3EBDD", "#D99072", "#B9C0A5"),
+        "light": ("#F3EBDD", "#C6BBAA", "#24231F", "#A34F36", "#66705A"),
+    }
+    background, rule, ink, rust, olive = palettes[theme]
     date = datetime.now(timezone.utc).date().isoformat()
     summary = escape(", ".join(f"{name}: {value:,}" for name, value in stats))
     cells = []
     for i, (name, value) in enumerate(stats):
-        x = 100 + i * 200
-        color = ("#FDE047", "#F8FAFC", "#4ADE80", "#38BDF8")[i]
+        x = 106 + (i % 2) * 208
+        y = 97 + (i // 2) * 88
+        color = (ink, ink, rust, olive)[i]
         cells.append(f"""
-    <text x="{x}" y="88" fill="{color}" font-size="40" font-weight="700">{value:,}</text>
-    <text x="{x}" y="119" fill="#CBD5E1" font-size="20">{escape(name)}</text>""")
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="800" height="144" viewBox="0 0 800 144" role="img" aria-labelledby="title desc">
+    <text x="{x}" y="{y}" fill="{color}" font-size="39" font-weight="700">{value:,}</text>
+    <text x="{x}" y="{y + 25}" fill="{ink}" font-size="17">{escape(name)}</text>""")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" role="img" aria-labelledby="title desc">
   <title id="title">Public GitHub activity on {date} UTC</title>
-  <desc id="desc">{summary}. Stars exclude forks. PRs exclude personal repositories.</desc>
-  <rect x="1" y="1" width="798" height="142" rx="14" fill="#10131B" stroke="#344155" stroke-width="2"/>
-  <g font-family="monospace" font-size="16" fill="#CBD5E1">
-    <text x="26" y="30" fill="#FDE047">~/activity</text>
-    <text x="774" y="30" text-anchor="end">{date} UTC</text>
+  <desc id="desc">{summary}. Stars count owned public repositories, excluding forks. PRs count public repositories outside this account.</desc>
+  <rect x="0.5" y="0.5" width="419" height="239" rx="6" fill="{background}" stroke="{rule}"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" fill="{ink}">
+    <text x="18" y="29" letter-spacing="0.7">PUBLIC ACTIVITY</text>
+    <text x="402" y="29" text-anchor="end">{date} UTC</text>
   </g>
-  <path d="M200 52v68M400 52v68M600 52v68" stroke="#344155"/>
-  <g font-family="Arial, sans-serif" text-anchor="middle">
+  <path d="M18 46H402M210 61V221M18 139H402" fill="none" stroke="{rule}"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
     {''.join(cells)}
   </g>
 </svg>
 """
 
 
-if __name__ == "__main__":
+def main():
     login = os.environ["GITHUB_REPOSITORY_OWNER"]
-    output = Path("dist/github-stats.svg")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(render(account_stats(login)), encoding="utf-8")
+    data = account_stats(login)
+    output = Path("dist")
+    output.mkdir(parents=True, exist_ok=True)
+    (output / "github-stats.svg").write_text(render(data), encoding="utf-8")
+    (output / "github-stats-light.svg").write_text(render(data, theme="light"), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

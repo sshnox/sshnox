@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Data integrity">
+  <title>Data integrity</title>
+  <desc>A document and check mark represent preserving existing data.</desc>
+  <rect x="1" y="1" width="62" height="62" rx="5" fill="#24231F" stroke="#5E594B" stroke-width="1"/>
+  <g fill="none" stroke="#E2A388" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11h20l8 8v31H18Z"/><path d="M38 11v9h8M25 28h14M25 35h9"/><path d="M30 46l5 5 11-13"/></g>
+</svg>

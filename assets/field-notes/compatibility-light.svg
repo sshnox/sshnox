@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Runtime compatibility">
+  <title>Runtime compatibility</title>
+  <desc>A browser window and server represent handling different runtime environments.</desc>
+  <rect x="1" y="1" width="62" height="62" rx="5" fill="#F3EBDD" stroke="#C9BCA4" stroke-width="1"/>
+  <g fill="none" stroke="#A34F36" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="13" width="30" height="26" rx="2"/><path d="M9 20h30M24 39v7M16 46h16"/><rect x="43" y="25" width="12" height="25" rx="1.5"/><path d="M47 31h4M47 37h4M47 43h4M34 30h6"/></g>
+</svg>

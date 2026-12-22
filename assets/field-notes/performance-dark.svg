@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Performance">
+  <title>Performance</title>
+  <desc>A gauge represents measured performance work.</desc>
+  <rect x="1" y="1" width="62" height="62" rx="5" fill="#24231F" stroke="#5E594B" stroke-width="1"/>
+  <g fill="none" stroke="#E2A388" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M12 47a23 23 0 1 1 40 0"/><path d="M18 23l4 4M32 17v6M46 23l-4 4M11 36h6M47 36h6M17 49h30"/><path d="M32 37l12-12"/><circle cx="32" cy="37" r="3"/></g>
+</svg>
