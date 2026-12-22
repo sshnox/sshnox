@@ -26,30 +26,15 @@ My open-source work includes fixes in **PETL**, **Amplitude’s TypeScript SDK**
   <img src="assets/workshop/section-contributions-light.svg" alt="Selected contributions" width="100%">
 </picture></h2>
 
-<a href="https://github.com/petl-developers/petl/pull/796"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/proof-petl-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/workshop/proof-petl-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workshop/proof-petl-dark.svg">
-  <img src="assets/workshop/proof-petl-light.svg" alt="PETL — Preserve every row. Merged PR 796. Existing data stays intact when appending." width="100%">
-</picture></a>
+<a href="https://github.com/petl-developers/petl/pull/796"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/proof-petl-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/workshop/proof-petl-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/workshop/proof-petl-dark.svg"><img src="assets/workshop/proof-petl-light.svg" alt="PETL — Preserve every row. Merged PR 796. Existing data stays intact when appending." width="100%"></picture></a>
 
 Appending after a partial read could overwrite existing rows. I fixed the write position and preserved preloaded contents, with regression tests for repeated CSV and text appends. **[Read the merged fix →](https://github.com/petl-developers/petl/pull/796)**
 
-<a href="https://github.com/amplitude/Amplitude-TypeScript/pull/2208"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/proof-amplitude-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/workshop/proof-amplitude-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workshop/proof-amplitude-dark.svg">
-  <img src="assets/workshop/proof-amplitude-light.svg" alt="Amplitude TypeScript — Respect the runtime. Merged PR 2208. Guard DOM tracking during server-side rendering." width="100%">
-</picture></a>
+<a href="https://github.com/amplitude/Amplitude-TypeScript/pull/2208"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/proof-amplitude-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/workshop/proof-amplitude-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/workshop/proof-amplitude-dark.svg"><img src="assets/workshop/proof-amplitude-light.svg" alt="Amplitude TypeScript — Respect the runtime. Merged PR 2208. Guard DOM tracking during server-side rendering." width="100%"></picture></a>
 
 Browser tracking setup assumed DOM and navigation APIs were available. I added environment guards and regression coverage so initialization handles server-side rendering. **[Read the merged fix →](https://github.com/amplitude/Amplitude-TypeScript/pull/2208)**
 
-<a href="https://github.com/hslee16/Archy/pull/840"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/proof-archy-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/workshop/proof-archy-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workshop/proof-archy-dark.svg">
-  <img src="assets/workshop/proof-archy-light.svg" alt="Archy — Assemble once. Merged PR 840. Accumulate call lines, then convert once per edge." width="100%">
-</picture></a>
+<a href="https://github.com/hslee16/Archy/pull/840"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/proof-archy-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/workshop/proof-archy-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/workshop/proof-archy-dark.svg"><img src="assets/workshop/proof-archy-light.svg" alt="Archy — Assemble once. Merged PR 840. Accumulate call lines, then convert once per edge." width="100%"></picture></a>
 
 I replaced repeated tuple copying with list accumulation and one conversion per call edge. The PR’s benchmark reports **21.10 s → 0.16 s** median graph assembly on a generated fixture with **80,000 calls to one dependency**, across three runs, **excluding parsing**. **[Read the fix and benchmark →](https://github.com/hslee16/Archy/pull/840)**
 
@@ -74,16 +59,7 @@ I replaced repeated tuple copying with list accumulation and one conversion per 
   <img src="assets/workshop/section-projects-light.svg" alt="Selected projects" width="100%">
 </picture></h2>
 
-<a href="https://sshnox.github.io/transformer-lab/"><picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/workshop/feature-transformer-mobile-static-dark.svg">
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/workshop/feature-transformer-mobile-static-light.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/workshop/feature-transformer-static-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workshop/feature-transformer-static-light.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/feature-transformer-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/workshop/feature-transformer-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workshop/feature-transformer-dark.svg">
-  <img src="assets/workshop/feature-transformer-light.svg" alt="Transformer Lab — a visual teaching demo with six illustrative stages." width="100%">
-</picture></a>
+<a href="https://sshnox.github.io/transformer-lab/"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/workshop/feature-transformer-mobile-static-dark.svg"><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/workshop/feature-transformer-mobile-static-light.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/workshop/feature-transformer-static-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/workshop/feature-transformer-static-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/feature-transformer-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/workshop/feature-transformer-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/workshop/feature-transformer-dark.svg"><img src="assets/workshop/feature-transformer-light.svg" alt="Transformer Lab — a visual teaching demo with six illustrative stages." width="100%"></picture></a>
 
 <a href="https://sshnox.github.io/transformer-lab/"><img src="assets/workshop/transformer-lab-preview.jpg" alt="Actual Transformer Lab interface: six pipeline stages, token cubes, and an attention panel with preset weights and a temperature control." width="100%"></a>
 
@@ -93,12 +69,7 @@ I replaced repeated tuple copying with list accumulation and one conversion per 
 
 <br>
 
-<a href="https://github.com/sshnox/excise"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/feature-excise-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/workshop/feature-excise-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workshop/feature-excise-dark.svg">
-  <img src="assets/workshop/feature-excise-light.svg" alt="excise — local image metadata tool. Schematic: inspect metadata, choose what to remove, save a local copy." width="100%">
-</picture></a>
+<a href="https://github.com/sshnox/excise"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/feature-excise-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/workshop/feature-excise-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/workshop/feature-excise-dark.svg"><img src="assets/workshop/feature-excise-light.svg" alt="excise — local image metadata tool. Schematic: inspect metadata, choose what to remove, save a local copy." width="100%"></picture></a>
 
 **Inspect image metadata on your own device.** A single-file browser tool for inspecting and removing embedded image metadata, with no build step or image upload.
 
@@ -111,16 +82,7 @@ I replaced repeated tuple copying with list accumulation and one conversion per 
   <img src="assets/workshop/section-workbench-light.svg" alt="On the workbench" width="100%">
 </picture></h2>
 
-<a href="https://github.com/sshnox/Real-time-collaborative-markdown-editor"><picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/workshop/mdlive-mobile-static-dark.svg">
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/workshop/mdlive-mobile-static-light.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/workshop/mdlive-static-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/workshop/mdlive-static-light.svg">
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/mdlive-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/workshop/mdlive-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workshop/mdlive-dark.svg">
-  <img src="assets/workshop/mdlive-light.svg" alt="mdlive — a CRDT library for concurrent edits. Illustrative schematic; library implemented, editor and server planned." width="100%">
-</picture></a>
+<a href="https://github.com/sshnox/Real-time-collaborative-markdown-editor"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/workshop/mdlive-mobile-static-dark.svg"><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/workshop/mdlive-mobile-static-light.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/workshop/mdlive-static-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/workshop/mdlive-static-light.svg"><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/workshop/mdlive-mobile-dark.svg"><source media="(max-width: 600px)" srcset="assets/workshop/mdlive-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/workshop/mdlive-dark.svg"><img src="assets/workshop/mdlive-light.svg" alt="mdlive — a CRDT library for concurrent edits. Illustrative schematic; library implemented, editor and server planned." width="100%"></picture></a>
 
 **Concurrent edits. Shared state.** A TypeScript CRDT library for merging concurrent and offline edits, including operations that arrive out of order. I’m building it as the foundation of a collaborative Markdown editor.
 
