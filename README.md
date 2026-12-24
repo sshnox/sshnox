@@ -1,10 +1,16 @@
-![Shoaib Shah — Local-first software and developer tools](./assets/branch-header.svg)
+data scientist. software developer. open source contributor.
 
-I’m a data science student in Lahore. I like building tools that keep data on your device and exploring how software handles edits made offline.
+[🌐 website](https://shoaibshah.tech/) · [linkedin](https://www.linkedin.com/in/sshnox/)
 
-[Website](https://shoaibshah.tech/) · [LinkedIn](https://www.linkedin.com/in/sshnox/)
+i'm shoaib, based in lahore, pakistan. when a new model tops an ai benchmark, i'm usually quick to try it out. i use coding agents in my day-to-day work and build retrieval-augmented generation (rag) systems.
 
-## Selected projects
+i write a lot of javascript and typescript, plus some python and go. lately i've been figuring out how to merge edits when two people change the same document offline. on the open source side, i've contributed fixes like [preserving unicode keywords during offline retrieval](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1573).
+
+## tools i use
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg" alt="Go" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="24" height="24">
+
+## selected projects
 
 | Project | What it does |
 | --- | --- |
@@ -13,9 +19,7 @@ I’m a data science student in Lahore. I like building tools that keep data on 
 | [Company Name Cleaner](https://github.com/sshnox/company-name-cleaner) | Cleans company names in the browser while preserving brand casing and international text. |
 | [Git Workflow Automator](https://github.com/sshnox/CLI-git-workflow-automator) | Handles branch cleanup and commit message tasks from the command line in Go. |
 
-**Languages** · TypeScript · JavaScript · Python · Go · Rust
-
-## Open source
+## open source
 
 **19 merged pull requests across 16 public repositories.** [View all on GitHub](https://github.com/search?q=is%3Apr+author%3Asshnox+is%3Apublic+-user%3Asshnox+is%3Amerged&type=pullrequests)
 
@@ -45,7 +49,7 @@ I’m a data science student in Lahore. I like building tools that keep data on 
 
 </details>
 
-## GitHub activity
+## github activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sshnox/sshnox/stats/github-stats.svg">
