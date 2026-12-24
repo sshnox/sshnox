@@ -1,15 +1,26 @@
-# Shoaib Shah
+![Shoaib Shah — Local-first software and developer tools](./assets/branch-header.svg)
 
-I’m Shoaib, a data science student in Lahore. I build local-first software and developer tools, and contribute fixes to open-source projects.
+I’m a data science student in Lahore. I like building tools that keep data on your device and exploring how software handles edits made offline.
 
-## Tech stack
+[Website](https://shoaibshah.tech/) · [LinkedIn](https://www.linkedin.com/in/sshnox/)
 
-**Languages:** TypeScript · JavaScript · Python · Go · Rust  
-**Tools:** Git
+## Selected projects
 
-## Merged external PRs
+| Project | What it does |
+| --- | --- |
+| [mdlive](https://github.com/sshnox/Real-time-collaborative-markdown-editor) | Merges concurrent text edits with a TypeScript CRDT. The core library works today. The editor is in progress. |
+| [ChatMeter](https://github.com/sshnox/chatmeter) | Keeps a manually recorded snapshot of ChatGPT usage in Chrome or Edge. |
+| [Company Name Cleaner](https://github.com/sshnox/company-name-cleaner) | Cleans company names in the browser while preserving brand casing and international text. |
+| [Git Workflow Automator](https://github.com/sshnox/CLI-git-workflow-automator) | Handles branch cleanup and commit message tasks from the command line in Go. |
+
+**Languages** · TypeScript · JavaScript · Python · Go · Rust
+
+## Open source
 
 **19 merged pull requests across 16 public repositories.** [View all on GitHub](https://github.com/search?q=is%3Apr+author%3Asshnox+is%3Apublic+-user%3Asshnox+is%3Amerged&type=pullrequests)
+
+<details>
+<summary>Browse merged pull requests by repository</summary>
 
 | Repository | Stars | Merged contributions |
 | --- | ---: | --- |
@@ -32,4 +43,11 @@ I’m Shoaib, a data science student in Lahore. I build local-first software and
 
 *Merged PRs and repository star counts checked on 23 December 2026.*
 
-[LinkedIn](https://www.linkedin.com/in/sshnox/) · [Website](https://shoaibshah.tech/)
+</details>
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sshnox/sshnox/stats/github-stats.svg">
+  <img src="https://raw.githubusercontent.com/sshnox/sshnox/stats/github-stats-light.svg" alt="Shoaib’s public GitHub account statistics">
+</picture>
