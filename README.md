@@ -1,3 +1,10 @@
+<a href="https://gitranks.com/profile/sshnox">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/sshnox/rank.svg?by=contributions&amp;theme=dark">
+    <img src="https://gitranks.com/badge/user/sshnox/rank.svg?by=contributions&amp;theme=light" alt="sshnox on GitRanks: contrib rank #8,675 · top 0.5%">
+  </picture>
+</a>
+
 data scientist. software developer. open source contributor.
 
 [🌐 website](https://shoaibshah.tech/) · [linkedin](https://www.linkedin.com/in/sshnox/)
@@ -23,8 +30,8 @@ i write a lot of javascript and typescript, plus some python and go. lately i've
 
 | repo | stars | merged |
 | :--- | ---: | ---: |
-| <img src="https://github.com/avelino.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[avelino/awesome-go](https://github.com/avelino/awesome-go)** [↗](https://github.com/avelino/awesome-go/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 202.2k | 1 |
-| <img src="https://github.com/Shubhamsaboo.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** [↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 149.6k | 3 |
+| <img src="https://github.com/avelino.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[avelino/awesome-go](https://github.com/avelino/awesome-go)** [↗](https://github.com/avelino/awesome-go/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 202.4k | 2 |
+| <img src="https://github.com/Shubhamsaboo.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** [↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 149.8k | 3 |
 | <img src="https://github.com/papers-we-love.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love)** [↗](https://github.com/papers-we-love/papers-we-love/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 112.8k | 1 |
 | <img src="https://github.com/kubernetes.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[kubernetes/minikube](https://github.com/kubernetes/minikube)** [↗](https://github.com/kubernetes/minikube/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 32.3k | 1 |
 | <img src="https://github.com/actualbudget.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[actualbudget/actual](https://github.com/actualbudget/actual)** [↗](https://github.com/actualbudget/actual/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 31.1k | 1 |
@@ -34,8 +41,8 @@ i write a lot of javascript and typescript, plus some python and go. lately i've
 | <img src="https://github.com/jedib0t.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[jedib0t/go-pretty](https://github.com/jedib0t/go-pretty)** [↗](https://github.com/jedib0t/go-pretty/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 3.6k | 1 |
 | <img src="https://github.com/betaflight.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[betaflight/betaflight-app](https://github.com/betaflight/betaflight-app)** [↗](https://github.com/betaflight/betaflight-app/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 3.4k | 1 |
 | <img src="https://github.com/pygments.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[pygments/pygments](https://github.com/pygments/pygments)** [↗](https://github.com/pygments/pygments/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 2.2k | 2 |
-| <img src="https://github.com/dgilland.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[dgilland/pydash](https://github.com/dgilland/pydash)** [↗](https://github.com/dgilland/pydash/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 1.4k | 1 |
+| <img src="https://github.com/dgilland.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[dgilland/pydash](https://github.com/dgilland/pydash)** [↗](https://github.com/dgilland/pydash/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 1.5k | 1 |
 | <img src="https://github.com/petl-developers.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[petl-developers/petl](https://github.com/petl-developers/petl)** [↗](https://github.com/petl-developers/petl/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 1.3k | 3 |
 | <img src="https://github.com/ClawBio.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[ClawBio/ClawBio](https://github.com/ClawBio/ClawBio)** [↗](https://github.com/ClawBio/ClawBio/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 1.2k | 1 |
 
-19 merged pull requests across 14 repositories with over 1k stars · [all merged PRs ↗](https://github.com/search?q=is%3Apr+author%3Asshnox+is%3Apublic+-user%3Asshnox+is%3Amerged&type=pullrequests) · 28 dec 2026
+20 merged pull requests across 14 repositories with over 1k stars · [all merged PRs ↗](https://github.com/search?q=is%3Apr+author%3Asshnox+is%3Apublic+-user%3Asshnox+is%3Amerged&type=pullrequests) · 28 dec 2026
