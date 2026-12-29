@@ -13,36 +13,14 @@ i'm shoaib, based in lahore, pakistan. when a new model tops an ai benchmark, i'
 
 i write a lot of javascript and typescript, plus some python and go. lately i've been figuring out how to merge edits when two people change the same document offline. on the open source side, i've contributed fixes like [preserving unicode keywords during offline retrieval](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1573).
 
-## what i work with
+### what i work with
 
-no fixed stack. i built [transformer lab](https://github.com/sshnox/transformer-lab) to see how attention works and [gitflow](https://github.com/sshnox/CLI-git-workflow-automator) to spend less time cleaning up branches.
-
-**languages**<br>
-<img src="assets/stack/typescript.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;TypeScript&ensp; <img src="assets/stack/javascript.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;JavaScript&ensp; <img src="assets/stack/python.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Python&ensp; <img src="assets/stack/go.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Go&ensp; <img src="assets/stack/sql.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;SQL&ensp; <img src="assets/stack/html5.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;HTML&ensp; <img src="assets/stack/css3.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;CSS
-
-**artificial intelligence**<br>
-<img src="assets/stack/agents.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;AI&nbsp;agents&ensp; <img src="assets/stack/rag.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;RAG&ensp; <img src="assets/stack/llms.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;LLMs&ensp; <img src="assets/stack/transformers.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Transformers&ensp; <img src="assets/stack/prompts.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Prompt&nbsp;design
-
-**data science & engineering**<br>
-<img src="assets/stack/analysis.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Data&nbsp;analysis&ensp; <img src="assets/stack/etl.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;ETL&ensp; <img src="assets/stack/cleaning.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Data&nbsp;cleaning&ensp; <img src="assets/stack/visualization.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Visualization&ensp; <img src="assets/stack/automation.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Automation
-
-**web & software engineering**<br>
-<img src="assets/stack/react.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;React&ensp; <img src="assets/stack/nodejs.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Node.js&ensp; <img src="assets/stack/express.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Express&ensp; <img src="assets/stack/threejs.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Three.js&ensp; <img src="assets/stack/websockets.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;WebSockets&ensp; <img src="assets/stack/api.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;REST&nbsp;APIs&ensp; <img src="assets/stack/extensions.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Browser&nbsp;extensions
-
-**ai workspace**<br>
-<img src="assets/stack/codex.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Codex&ensp; <img src="assets/stack/claude.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Claude&nbsp;Code&ensp; <img src="assets/stack/chatgpt.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;ChatGPT&ensp; <img src="assets/stack/gemini.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Gemini&ensp; <img src="assets/stack/google.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Google&nbsp;AI&nbsp;Studio
-
-**infrastructure & tooling**<br>
-<img src="assets/stack/git.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Git&ensp; <img src="assets/stack/githubactions.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions&ensp; <img src="assets/stack/docker.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Docker&ensp; <img src="assets/stack/linux.png" width="18" height="18" align="absmiddle" alt="">&nbsp;Linux&ensp; <img src="assets/stack/terminal.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;CLI&nbsp;tools&ensp; <img src="assets/stack/cicd.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;CI/CD
-
-## selected projects
-
-| Project | What it does |
-| --- | --- |
-| [mdlive](https://github.com/sshnox/Real-time-collaborative-markdown-editor) | Merges concurrent text edits with a TypeScript CRDT. The core library works today. The editor is in progress. |
-| [ChatMeter](https://github.com/sshnox/chatmeter) | Keeps a manually recorded snapshot of ChatGPT usage in Chrome or Edge. |
-| [Company Name Cleaner](https://github.com/sshnox/company-name-cleaner) | Cleans company names in the browser while preserving brand casing and international text. |
-| [Git Workflow Automator](https://github.com/sshnox/CLI-git-workflow-automator) | Handles branch cleanup and commit message tasks from the command line in Go. |
+<sub><img src="assets/stack/terminal.svg" width="15" height="15" align="absmiddle" alt="">&nbsp; <strong>languages</strong>&ensp; TypeScript · JavaScript · Python · Go · SQL · HTML · CSS</sub><br>
+<sub><img src="assets/stack/agents.svg" width="15" height="15" align="absmiddle" alt="">&nbsp; <strong>ai</strong>&ensp; AI&nbsp;agents · RAG · LLMs · Transformers · Prompt&nbsp;design</sub><br>
+<sub><img src="assets/stack/analysis.svg" width="15" height="15" align="absmiddle" alt="">&nbsp; <strong>data</strong>&ensp; Data&nbsp;analysis · ETL · Data&nbsp;cleaning · Visualization · Automation</sub><br>
+<sub><img src="assets/stack/api.svg" width="15" height="15" align="absmiddle" alt="">&nbsp; <strong>web &amp; software</strong>&ensp; React · Node.js · Express · Three.js · WebSockets · REST&nbsp;APIs · Browser&nbsp;extensions</sub><br>
+<sub><img src="assets/stack/prompts.svg" width="15" height="15" align="absmiddle" alt="">&nbsp; <strong>ai workspace</strong>&ensp; Codex · Claude&nbsp;Code · ChatGPT · Gemini · Google&nbsp;AI&nbsp;Studio</sub><br>
+<sub><img src="assets/stack/cicd.svg" width="15" height="15" align="absmiddle" alt="">&nbsp; <strong>tooling</strong>&ensp; Git · GitHub&nbsp;Actions · Docker · Linux · CLI&nbsp;tools · CI/CD</sub>
 
 ## oss.
 
