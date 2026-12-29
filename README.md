@@ -13,9 +13,27 @@ i'm shoaib, based in lahore, pakistan. when a new model tops an ai benchmark, i'
 
 i write a lot of javascript and typescript, plus some python and go. lately i've been figuring out how to merge edits when two people change the same document offline. on the open source side, i've contributed fixes like [preserving unicode keywords during offline retrieval](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1573).
 
-## tools i use
+## what i work with
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg" alt="Go" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="24" height="24">
+no fixed stack. i built [transformer lab](https://github.com/sshnox/transformer-lab) to see how attention works and [gitflow](https://github.com/sshnox/CLI-git-workflow-automator) to spend less time cleaning up branches.
+
+**languages**<br>
+<img src="assets/stack/typescript.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;TypeScript&ensp; <img src="assets/stack/javascript.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;JavaScript&ensp; <img src="assets/stack/python.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Python&ensp; <img src="assets/stack/go.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Go&ensp; <img src="assets/stack/sql.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;SQL&ensp; <img src="assets/stack/html5.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;HTML&ensp; <img src="assets/stack/css3.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;CSS
+
+**artificial intelligence**<br>
+<img src="assets/stack/agents.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;AI&nbsp;agents&ensp; <img src="assets/stack/rag.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;RAG&ensp; <img src="assets/stack/llms.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;LLMs&ensp; <img src="assets/stack/transformers.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Transformers&ensp; <img src="assets/stack/prompts.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Prompt&nbsp;design
+
+**data science & engineering**<br>
+<img src="assets/stack/analysis.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Data&nbsp;analysis&ensp; <img src="assets/stack/etl.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;ETL&ensp; <img src="assets/stack/cleaning.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Data&nbsp;cleaning&ensp; <img src="assets/stack/visualization.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Visualization&ensp; <img src="assets/stack/automation.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Automation
+
+**web & software engineering**<br>
+<img src="assets/stack/react.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;React&ensp; <img src="assets/stack/nodejs.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Node.js&ensp; <img src="assets/stack/express.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Express&ensp; <img src="assets/stack/threejs.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Three.js&ensp; <img src="assets/stack/websockets.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;WebSockets&ensp; <img src="assets/stack/api.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;REST&nbsp;APIs&ensp; <img src="assets/stack/extensions.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Browser&nbsp;extensions
+
+**ai workspace**<br>
+<img src="assets/stack/codex.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Codex&ensp; <img src="assets/stack/claude.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Claude&nbsp;Code&ensp; <img src="assets/stack/chatgpt.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;ChatGPT&ensp; <img src="assets/stack/gemini.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Gemini&ensp; <img src="assets/stack/google.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Google&nbsp;AI&nbsp;Studio
+
+**infrastructure & tooling**<br>
+<img src="assets/stack/git.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Git&ensp; <img src="assets/stack/githubactions.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions&ensp; <img src="assets/stack/docker.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Docker&ensp; <img src="assets/stack/linux.png" width="18" height="18" align="absmiddle" alt="">&nbsp;Linux&ensp; <img src="assets/stack/terminal.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;CLI&nbsp;tools&ensp; <img src="assets/stack/cicd.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;CI/CD
 
 ## selected projects
 
