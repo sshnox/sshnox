@@ -13,9 +13,63 @@ i'm shoaib, based in lahore, pakistan. when a new model tops an ai benchmark, i'
 
 i write a lot of javascript and typescript, plus some python and go. lately i've been figuring out how to merge edits when two people change the same document offline. on the open source side, i've contributed fixes like [preserving unicode keywords during offline retrieval](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1573).
 
-## tools i use
+## tech stack
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original.svg" alt="Go" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" width="24" height="24"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="24" height="24">
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+      <img src="assets/stack/typescript.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;TypeScript&emsp;
+      <img src="assets/stack/javascript.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;JavaScript&emsp;
+      <img src="assets/stack/python.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Python&emsp;
+      <img src="assets/stack/go.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Go
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI &amp; data</strong></td>
+    <td>
+      <img src="assets/stack/agents.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;AI&nbsp;agents&emsp;
+      <img src="assets/stack/rag.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;RAG&emsp;
+      <img src="assets/stack/llms.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;LLMs&emsp;
+      <img src="assets/stack/etl.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;ETL&nbsp;pipelines&emsp;
+      <img src="assets/stack/sql.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;SQL
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>
+      <img src="assets/stack/react.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;React&emsp;
+      <img src="assets/stack/threejs.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Three.js&emsp;
+      <img src="assets/stack/html5.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;HTML5&emsp;
+      <img src="assets/stack/css3.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;CSS3
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>
+      <img src="assets/stack/nodejs.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Node.js&emsp;
+      <img src="assets/stack/express.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Express&emsp;
+      <img src="assets/stack/websockets.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;WebSockets
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI tools</strong></td>
+    <td>
+      <img src="assets/stack/codex.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Codex&emsp;
+      <img src="assets/stack/claude.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Claude&nbsp;Code&emsp;
+      <img src="assets/stack/chatgpt.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;ChatGPT
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Development</strong></td>
+    <td>
+      <img src="assets/stack/git.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Git&emsp;
+      <img src="assets/stack/githubactions.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;GitHub&nbsp;Actions&emsp;
+      <img src="assets/stack/docker.svg" width="22" height="22" align="absmiddle" alt="">&nbsp;Docker&emsp;
+      <img src="assets/stack/linux.png" width="22" height="22" align="absmiddle" alt="">&nbsp;Linux
+    </td>
+  </tr>
+</table>
 
 ## selected projects
 
