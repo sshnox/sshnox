@@ -26,9 +26,9 @@ i write a lot of javascript and typescript, plus some python and go. lately i've
 
 | repo | stars | merged |
 | :--- | ---: | ---: |
-| <img src="https://github.com/stablyai.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[stablyai/orca](https://github.com/stablyai/orca)** [↗](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Asshnox+is%3Aclosed) | ⭐ 222.8k | 3 |
-| <img src="https://github.com/avelino.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[avelino/awesome-go](https://github.com/avelino/awesome-go)** [↗](https://github.com/avelino/awesome-go/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 202.7k | 2 |
-| <img src="https://github.com/Shubhamsaboo.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** [↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 149.9k | 3 |
+| <img src="https://github.com/stablyai.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[stablyai/orca](https://github.com/stablyai/orca)** [↗](https://github.com/stablyai/orca/pulls?q=is%3Apr+author%3Asshnox+is%3Aclosed) | ⭐ 224.8k | 3 |
+| <img src="https://github.com/avelino.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[avelino/awesome-go](https://github.com/avelino/awesome-go)** [↗](https://github.com/avelino/awesome-go/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 202.8k | 3 |
+| <img src="https://github.com/Shubhamsaboo.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** [↗](https://github.com/Shubhamsaboo/awesome-llm-apps/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 150.0k | 3 |
 | <img src="https://github.com/papers-we-love.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love)** [↗](https://github.com/papers-we-love/papers-we-love/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 112.9k | 1 |
 | <img src="https://github.com/angular.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[angular/angular](https://github.com/angular/angular)** [↗](https://github.com/angular/angular/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 101.6k | 1 |
 | <img src="https://github.com/kubernetes.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[kubernetes/minikube](https://github.com/kubernetes/minikube)** [↗](https://github.com/kubernetes/minikube/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 32.3k | 1 |
@@ -43,5 +43,5 @@ i write a lot of javascript and typescript, plus some python and go. lately i've
 | <img src="https://github.com/petl-developers.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[petl-developers/petl](https://github.com/petl-developers/petl)** [↗](https://github.com/petl-developers/petl/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 1.3k | 4 |
 | <img src="https://github.com/ClawBio.png?size=40" width="20" height="20" align="absmiddle" alt="">&nbsp;**[ClawBio/ClawBio](https://github.com/ClawBio/ClawBio)** [↗](https://github.com/ClawBio/ClawBio/pulls?q=is%3Apr+author%3Asshnox+is%3Amerged) | ⭐ 1.2k | 1 |
 
-25 merged PRs across 16 repos with over 1k stars<br>
-<sub>35 merged PRs across 25 external public repos overall · [merged PR search ↗](https://github.com/search?q=is%3Apr+author%3Asshnox+is%3Apublic+-user%3Asshnox+is%3Amerged&type=pullrequests) · 30 dec 2026</sub>
+26 merged PRs across 16 repos with over 1k stars<br>
+<sub>37 merged PRs across 26 external public repos overall · [merged PR search ↗](https://github.com/search?q=is%3Apr+author%3Asshnox+is%3Apublic+-user%3Asshnox+is%3Amerged&type=pullrequests) · 30 dec 2026</sub>
